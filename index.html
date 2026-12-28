@@ -142,7 +142,7 @@ body.hojas #impreso{display:block}#impreso h1{font-size:24px}#impreso h2{font-si
 <div id="sala" role="dialog" aria-modal="true" aria-label="Presentación" hidden><div class="escena"><div class="cuadro" id="cuadro"></div></div>
   <div class="mesa" id="mesa"><button id="antes">Anterior</button><button id="pausa">Pausar</button><button id="despues">Siguiente</button><span id="cuenta"></span><button id="voz" aria-pressed="true">Voz encendida</button><button id="salir">Salir</button></div></div>
 <script>
-// Todo el texto de la guía, la voz y los videos sale de aquí. Después de cambiarlo: video.py y armar.py (ver LEEME.md).
+// Todo el texto de la guía, la voz y los videos sale de aquí. Después de cambiarlo: video.py y armar.py (ver LEEME.txt).
 // Un paso = una escena del video: img (captura), f (recuadro, nombre en focos.json), a (qué hacer), t (título), voz (lo que se dice y se lee).
 // Sin img: tarjeta [[título, texto]…] o portada. Regla del usuario: decir «equipo regional», no «jurisdicción».
 const s = (img, f, a, t, voz) => ({ img, f, a, t, voz });
@@ -211,7 +211,7 @@ const PROCESOS = [
   s('dos-9', 'chip', 'Revise', 'La cartilla cambió', 'La dosis ya está en verde, y el sistema calculó desde cuándo le toca la siguiente.'),
   s('dos-11', 'hexa', 'Revise', 'El frasco se descontó', 'En Existencias, ese lote bajó de veinte a diecinueve frascos cerrados. Nadie tuvo que restarlo.'),
   s('dos-10', 'otra', 'Toque', 'Continúe con la siguiente persona', 'Para continuar, toque Buscar otra persona. La unidad se queda puesta, y puede escanear la siguiente CURP.')],
-  dudas: [['Guardé y no vi el mensaje', 'Vuelva a tocar Guardar con los mismos datos: el sistema reconoce el envío y no lo duplica. También puede buscar a la persona y revisar su historial.'], ['Sin internet', 'Anote en papel persona, vacuna, dosis, lote y quién aplicó. Captúrelo al volver la señal, con la fecha real.'], ['No aparece una vacuna', 'Solo se ofrecen las que corresponden a su edad, sexo o embarazo. Si está embarazada, registre primero el embarazo en su expediente.']] },
+  dudas: [['Guardé y no vi el mensaje', 'En la misma pestaña, toque «Consultar último envío», arriba de la captura: le dice si quedó guardado y con qué folio. Si no llegó, vuelva a tocar Guardar con los mismos datos: el sistema reconoce el envío y no lo duplica.'], ['Sin internet', 'Anote en papel persona, vacuna, dosis, lote y quién aplicó. Captúrelo al volver la señal, con la fecha real.'], ['No aparece una vacuna', 'Solo se ofrecen las que corresponden a su edad, sexo o embarazo. Si está embarazada, registre primero el embarazo en su expediente.']] },
 
 { id: 'cartilla', nivel: 'unidad', nombre: 'Ajustar la cartilla', cuando: 'Trae dosis de otro lugar, o hay un dato equivocado', quien: 'Personal de la unidad, con cuenta', pasos: [
   inicio('Unidad de salud', 'Ajustar la cartilla', 'Hay tres ajustes comunes. Agregar una dosis que ya traía, corregir una dosis mal capturada, y registrar la entrega de una cartilla.'),
